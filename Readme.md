@@ -1,3 +1,6 @@
+**Link de descarga del apk**
+[text](https://drive.google.com/file/d/1b1L8CPbB-B4XvW25Bes5Ouzr5yIl72SI/view?usp=sharing)
+
 **Descripción**  
 Pequeña app móvil hecha con Ionic + React y empaquetada con Capacitor. Muestra un perfil de estudiante en la pantalla de inicio con la foto en `public/foto.png`.
 
